@@ -1,1 +1,16 @@
 
+pandas
+numpy
+datasets            # load the dataset from Hugging Face
+nltk                # Arabic stopwords
+camel-tools         # noun & accusative tagging
+scikit-learn        # TF-IDF, LR, SVM, RF, GroupKFold, metrics
+xgboost             # XGBoost
+torch               # FFN
+transformers        # AraBERT
+joblib              # saving models
+matplotlib
+seaborn
+arabic-reshaper     # Arabic text in plots
+python-bidi         # Arabic text in plots
+tqdm
